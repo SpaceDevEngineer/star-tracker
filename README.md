@@ -5,6 +5,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-U--Net-ee4c2c)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Live demo](https://img.shields.io/badge/demo-Streamlit-ff4b4b)](https://star-tracker-6vwnvtkvpow2eysg23i45l.streamlit.app)
+[![MSc thesis](https://img.shields.io/badge/MSc%20thesis-PDF-0b2545)](docs/thesis/Kuchkorov_2026_MSc_Thesis_Star_Tracker.pdf)
 
 **Given one photo of the sky and nothing else, which way is the spacecraft pointing?**
 This project answers that on **real images taken in orbit by NASA's TESS satellite**,
@@ -14,6 +15,10 @@ matching, RANSAC, Wahba's problem, plate solving) then works out the full 3-axis
 Every answer is checked, so the system either returns the right answer or refuses.
 
 ### 🎯 [Try the live interactive demo →](https://star-tracker-6vwnvtkvpow2eysg23i45l.streamlit.app)
+
+### 📄 [Read the MSc thesis (PDF, 57 pages) →](docs/thesis/Kuchkorov_2026_MSc_Thesis_Star_Tracker.pdf) · [4-page summary](docs/thesis/Kuchkorov_2026_Thesis_Summary.pdf)
+
+*Master's thesis in Data Science and Engineering, Politecnico di Torino, defended on 30 November 2026.*
 
 *Walks through every pipeline stage with the real numbers (detections, triangle,
 plate solve, quality gate, final attitude) on 16 TESS images. Replay mode renders in
@@ -215,6 +220,7 @@ star-tracker/
 ├── README.md                ← this file
 ├── RESULTS.md               ← detailed result tables
 ├── PROJECT_DESCRIPTION.md   ← longer technical write-up
+├── docs/thesis/             ← MSc thesis (full PDF) + 4-page summary
 ├── Code/
 │   ├── Star_ID/
 │   │   ├── inference_full.py       ← full lost-in-space pipeline + refusal-retry
@@ -273,14 +279,41 @@ Actions, SLURM GPU cluster.
 
 ---
 
+## Thesis
+
+The full method, experiments and discussion are in the thesis:
+
+> T. Kuchkorov, *Deep Learning Approaches to Star Tracker Attitude Determination:
+> Lost-in-Space Attitude Determination Using Real TESS Imagery*. Master's thesis,
+> Politecnico di Torino, 2026.
+> Supervisor: Prof. Giuseppe Rizzo. Co-supervisors: Maurizio Fantino, Stefano Bergia.
+> [PDF](docs/thesis/Kuchkorov_2026_MSc_Thesis_Star_Tracker.pdf) ·
+> [4-page summary](docs/thesis/Kuchkorov_2026_Thesis_Summary.pdf)
+
+```bibtex
+@mastersthesis{kuchkorov2026startracker,
+  author = {Kuchkorov, Temur},
+  title  = {Deep Learning Approaches to Star Tracker Attitude Determination:
+            Lost-in-Space Attitude Determination Using Real {TESS} Imagery},
+  school = {Politecnico di Torino},
+  year   = {2026},
+  type   = {Master's thesis}
+}
+```
+
+---
+
 ## Acknowledgements
+
+Prof. Giuseppe Rizzo for supervising the thesis, and Maurizio Fantino and Stefano
+Bergia for their guidance and detailed feedback throughout the work.
 
 NASA's TESS mission and the TICA team for the public full-frame images. ESA's Hipparcos
 mission for the reference star catalogue.
 
 ## Author
 
-**Temur Kuchkorov**, Master's thesis project, 2025–2026.
+**Temur Kuchkorov**, MSc in Data Science and Engineering, Politecnico di Torino (2026).
 [Email](mailto:timka02qochqorov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/temurkuchkorov/)
 
 ## License
